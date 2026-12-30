@@ -1,6 +1,6 @@
 # Privacy Policy for Droidnet Comlink
 
-Last updated: December 18, 2026
+Last updated: December 30, 2026
 
 ## Overview
 
@@ -110,7 +110,7 @@ Apple states that, by default, only you can access your private CloudKit databas
 
 ### Deleting and Turning Off
 
-- **Deleting a command or category.** When iCloud Sync is on, the App marks the item as deleted in iCloud so your other devices remove it. The item's record, including its contents, stays in your private iCloud database. "Delete Permanently" in Recently Deleted removes an item from the device you are using.
+- **Deleting a command or category.** When iCloud Sync is on, the App marks the item as deleted in iCloud so your other devices remove it. The item's record, including its contents, stays in your private iCloud database. "Delete Permanently" in Recently Deleted removes a command from the device you are using and, when iCloud Sync is on, deletes its record from iCloud. If that can't be done at once (for example, while offline), the App tries again on each sync. If another device that still had the command in Recently Deleted uploads it again, the App deletes that record again. If another device restores or edits the command after you deleted it, that change is kept.
 - **Turning off iCloud Sync.** This stops syncing on that device. It does not delete data already stored in iCloud or on your device.
 - **Removing the App's data from iCloud.** This version of the App has no button for it. First turn off iCloud Sync on every device that uses the App, so the data isn't uploaded again. Then, on your iPhone or iPad, open Settings, tap your name, tap iCloud, and tap Storage (or Manage Account Storage). If Droidnet Comlink appears in the list, tap it and delete its data. Apple controls what that option removes. If you need help, contact us.
 
